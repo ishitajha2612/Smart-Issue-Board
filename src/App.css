@@ -1,0 +1,232 @@
+/* ================= GLOBAL ================= */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #f5f5f5;
+}
+
+/* BUTTONS */
+button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+button.outline {
+  background: #fff;
+  border: 2px solid #8c6ec3;
+  color: #8c6ec3;
+}
+button.back-home {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #8c6ec3, #fbc2eb);
+  color: #fff;
+}
+
+/* ================= LANDING ================= */
+.page.landing {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #c3aed6, #fbc2eb, #89f7fe);
+}
+.center-box {
+  background: #fff;
+  padding: 50px 40px;
+  border-radius: 20px;
+  max-width: 700px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+}
+.main-heading {
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 800;
+  background: linear-gradient(90deg, #8c6ec3, #fbc2eb, #89f7fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+}
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: #555;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ================= AUTH ================= */
+.page.auth {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f0f4ff, #d6c6f5, #c6f6d5);
+}
+.auth-card {
+  background: #fff;
+  padding: 40px 36px;
+  border-radius: 20px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+.auth-card h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #6b5b95;
+}
+.auth-card p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.auth-card input:focus {
+  border-color: #8c6ec3;
+  box-shadow: 0 0 6px rgba(140,110,195,0.3);
+  outline: none;
+}
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #8c6ec3, #fbc2eb);
+  color: #fff;
+  transition: 0.3s;
+}
+.auth-card button:hover {
+  opacity: 0.85;
+  box-shadow: 0 6px 15px rgba(140,110,195,0.4);
+}
+.switch {
+  margin-top: 14px;
+  color: #8c6ec3;
+  cursor: pointer;
+  font-size: 14px;
+}
+.switch:hover {
+  text-decoration: underline;
+}
+
+/* ================= DASHBOARD ================= */
+.page.dashboard {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+}
+.dashboard-card {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* FORM CARD */
+.form-card {
+  flex: 1;
+  background: #e8eaf6;
+  padding: 30px 28px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+}
+.form-card h3 {
+  margin-bottom: 16px;
+  color: #6b5b95;
+}
+.form-card form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 12px;
+}
+.form-card form input,
+.form-card form textarea,
+.form-card form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+textarea { min-height: 100px; }
+button.submit-btn {
+  background: linear-gradient(135deg, #8c6ec3, #fbc2eb);
+  color: #fff;
+  width: 100%;
+  margin-top: 12px;
+}
+button.submit-btn:hover {
+  opacity: 0.85;
+}
+
+/* ISSUE LIST */
+.issue-list {
+  flex: 1;
+  background: #d0f0fd;
+  padding: 30px 28px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+  max-height: 700px;
+  overflow-y: auto;
+}
+.issue-list h3 {
+  margin-bottom: 16px;
+}
+.issue-list select {
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 48%;
+  margin-right: 4%;
+}
+.issue-list ul {
+  list-style: none;
+  padding: 0;
+}
+.issue-list li {
+  background: #fef9f9;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border-left: 5px solid #8c6ec3;
+}
+button.danger {
+  background: #ff6b6b;
+  margin-top: 16px;
+  width: 100%;
+}
